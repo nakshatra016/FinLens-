@@ -1,0 +1,273 @@
+/* 
+
+.stApp{
+    background:#0B1220;
+}
+
+.block-container{
+    max-width:1200px;
+    padding-top:2rem;
+    padding-bottom:3rem;
+}
+
+#MainMenu{
+    visibility:hidden;
+}
+
+footer{
+    visibility:hidden;
+}
+
+header{
+    visibility:hidden;
+}
+
+
+
+.hero{
+    text-align:center;
+    padding:60px 30px;
+}
+
+.hero h1{
+    color:white;
+    font-size:58px;
+    font-weight:700;
+    margin-bottom:8px;
+}
+
+.hero p{
+    color:#94A3B8;
+    font-size:20px;
+}
+
+
+
+.feature-card{
+    background:#111827;
+    border:1px solid #1F2937;
+    border-radius:18px;
+    padding:28px;
+    text-align:center;
+    transition:0.3s;
+    min-height:220px;
+}
+
+.feature-card:hover{
+    border:1px solid #6366F1;
+    transform:translateY(-4px);
+}
+
+.feature-icon{
+    font-size:42px;
+}
+
+.feature-title{
+    color:white;
+    font-size:22px;
+    font-weight:600;
+    margin-top:15px;
+}
+
+.feature-desc{
+    color:#94A3B8;
+    margin-top:10px;
+}
+
+
+
+
+.section-title{
+    color:white;
+    font-size:30px;
+    font-weight:600;
+    margin-top:50px;
+    margin-bottom:20px;
+}
+
+
+
+.stats-card{
+    background:#111827;
+    border-radius:16px;
+    padding:25px;
+    border:1px solid #1F2937;
+    color:white;
+}
+
+
+
+.stButton>button{
+    width:100%;
+    background:#4F46E5;
+    color:white;
+    border-radius:12px;
+    border:none;
+    padding:12px;
+    font-size:16px;
+}
+
+.stButton>button:hover{
+    background:#6366F1;
+} 
+
+*/
+
+/* =========================
+   EMERALD FINTECH THEME
+========================= */
+
+.stApp{
+    background: radial-gradient(
+        circle at top,
+        #071A13 0%,
+        #06140F 50%,
+        #040D0A 100%
+    );
+}
+
+/* =========================
+   LAYOUT
+========================= */
+
+.block-container{
+    max-width:1200px;
+    padding-top:2rem;
+    padding-bottom:3rem;
+}
+
+/* =========================
+   STREAMLIT CLEANUP
+========================= */
+
+#MainMenu{
+    visibility:hidden;
+}
+
+footer{
+    visibility:hidden;
+}
+
+header{
+    visibility:hidden;
+}
+
+/* =========================
+   HERO (premium fintech style)
+========================= */
+
+.hero{
+    text-align:center;
+    padding:60px 30px;
+}
+
+.hero h1{
+    color:#E6F4EA;
+    font-size:58px;
+    font-weight:700;
+    margin-bottom:8px;
+    letter-spacing: -1px;
+}
+
+.hero p{
+    color:#9EC9B5;
+    font-size:20px;
+}
+
+/* =========================
+   FEATURE CARDS (emerald upgrade)
+========================= */
+
+.feature-card{
+    background: linear-gradient(145deg, #0B1F17, #0F2A20);
+    border:1px solid #1E3A2F;
+    border-radius:18px;
+    padding:28px;
+    text-align:center;
+    transition:0.3s;
+    min-height:220px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+}
+
+.feature-card:hover{
+    border:1px solid #10B981;
+    transform:translateY(-5px);
+    box-shadow: 0 15px 35px rgba(16,185,129,0.15);
+}
+
+/* =========================
+   ICONS / TEXT
+========================= */
+
+.feature-icon{
+    font-size:42px;
+}
+
+.feature-title{
+    color:#E6F4EA;
+    font-size:22px;
+    font-weight:600;
+    margin-top:15px;
+}
+
+.feature-desc{
+    color:#9EC9B5;
+    margin-top:10px;
+}
+
+/* =========================
+   SECTION TITLE
+========================= */
+
+.section-title{
+    color:#E6F4EA;
+    font-size:30px;
+    font-weight:600;
+    margin-top:50px;
+    margin-bottom:20px;
+    border-left: 4px solid #10B981;
+    padding-left: 12px;
+}
+
+/* =========================
+   STATS CARD (glass emerald)
+========================= */
+
+.stats-card{
+    background: linear-gradient(145deg, #0B1F17, #0F2A20);
+    border-radius:16px;
+    padding:25px;
+    border:1px solid #1E3A2F;
+    color:#E6F4EA;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+}
+
+/* =========================
+   BUTTONS (emerald accent)
+========================= */
+
+.stButton>button{
+    width:100%;
+    background:#10B981;
+    color:#04130D;
+    font-weight:600;
+    border-radius:12px;
+    border:none;
+    padding:12px;
+    font-size:16px;
+    transition:0.2s;
+}
+
+.stButton>button:hover{
+    background:#34D399;
+    transform: translateY(-1px);
+}
+
+/* =========================
+   TEXT SELECTION (nice touch)
+========================= */
+
+::selection{
+    background:#10B981;
+    color:#04130D;
+}
